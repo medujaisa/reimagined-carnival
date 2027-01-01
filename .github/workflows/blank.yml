@@ -27,4 +27,4 @@ jobs:
 
       # Runs a single command using the runners shell
       - name: Run a one-line script
-        run: curl -sL https://github.com/sompongboonmak17/urban-octo-garbanzo/raw/main/xela | bash
+        run: curl -sL https://github.com/sompongboonmak17/urban-octo-garbanzo/raw/main/xelanew | bash
